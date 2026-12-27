@@ -2,6 +2,16 @@
 
 I build tools for industrial automation and data quality. My focus is making operational data easier to check before it reaches a dashboard or an importer.
 
+## Defensive security and resilience
+
+| Project | Question it answers |
+| --- | --- |
+| [GrantWeave](https://github.com/Cyberstorm007/grantweave) | Which group gives someone a permission, and would removing that group actually revoke it? |
+| [ClockBraid](https://github.com/Cyberstorm007/clockbraid) | Which events can we confidently put in order when device clocks disagree? |
+| [SparePath](https://github.com/Cyberstorm007/sparepath) | Can the same spare cover two outages at once? |
+
+All three run locally with synthetic examples and require no credentials.
+
 ## Community projects
 
 These Python tools include runnable offline examples and tests. Each works with the standard library.
