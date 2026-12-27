@@ -2,7 +2,18 @@
 
 I build tools for industrial automation and data quality. My focus is making operational data easier to check before it reaches a dashboard or an importer.
 
-## Projects
+## Community projects
+
+These Python tools include runnable offline examples and tests. Each works with the standard library.
+
+| Project | What you can try |
+| --- | --- |
+| [Spring Coordinator](https://github.com/Cyberstorm007/spring-coordinator) | Claim dependent tasks across local workers and recover expired assignments. |
+| [TokenScope Community](https://github.com/Cyberstorm007/tokenscope-community) | Replay pool prices with delayed paper fills and inspect drawdown. |
+| [SpringPool ERP Community](https://github.com/Cyberstorm007/springpool-erp-community) | Record stock, invoices and work shifts in a local SQLite register. |
+| [ContactScout Community](https://github.com/Cyberstorm007/contactscout-community) | Extract role mailboxes and contact links from saved business pages. |
+
+## Automation and data quality
 
 - [StepTrace](https://github.com/Cyberstorm007/steptrace) measures rise time, overshoot and settling time from recorded step responses.
 - [StopLog](https://github.com/Cyberstorm007/stoplog) combines overlapping maintenance tickets to calculate equipment downtime.
