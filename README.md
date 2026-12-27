@@ -1,4 +1,4 @@
-# Jesse Powers Injety
+# Jesse Powers Injety · Cyberstorm007
 
 I build tools for industrial automation and data quality. My focus is making operational data easier to check before it reaches a dashboard or an importer.
 
@@ -15,6 +15,9 @@ These Python tools include runnable offline examples and tests. Each works with 
 
 ## Automation and data quality
 
+- [SourceBadge](https://github.com/Cyberstorm007/sourcebadge) checks source files for missing attribution comments. My projects use the mark `Cyberstorm007 | github.com/Cyberstorm007`.
+- [LoopScale](https://github.com/Cyberstorm007/loopscale) converts recorded sensor readings to engineering units and flags out-of-range values.
+- [CycleLedger](https://github.com/Cyberstorm007/cycleledger) measures cycle times by machine and highlights unfinished cycles.
 - [StepTrace](https://github.com/Cyberstorm007/steptrace) measures rise time, overshoot and settling time from recorded step responses.
 - [StopLog](https://github.com/Cyberstorm007/stoplog) combines overlapping maintenance tickets to calculate equipment downtime.
 - [Column Watch](https://github.com/Cyberstorm007/column-watch) compares CSV exports and flags changes that could break an import.
